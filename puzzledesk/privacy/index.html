@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy policy for the PuzzleDesk app from Off Hours Studio.">
+  <meta name="description" content="Privacy policy for the PuzzleDesk app for Android and iOS from Off Hours Studio.">
   <meta name="theme-color" content="#6750a4">
   <title>PuzzleDesk Privacy Policy · Off Hours Studio</title>
   <link rel="stylesheet" href="/styles.css">
@@ -29,19 +29,19 @@
     <header class="policy-header">
       <p class="eyebrow">PuzzleDesk</p>
       <h1>Privacy Policy</h1>
-      <p class="policy-meta">Effective and last updated: November 16, 2026</p>
+      <p class="policy-meta">Effective and last updated: December 29, 2026</p>
     </header>
 
     <div class="policy-layout">
       <aside class="policy-summary" aria-label="Privacy summary">
         <strong>Plain-language summary</strong>
-        <p>Puzzle gameplay and personal statistics stay in local app storage. PuzzleDesk has no account system and no first-party analytics or crash-reporting service. Google services handle Android ads, consent, purchases, and optional Play review flows.</p>
+        <p>Puzzle gameplay and personal statistics stay in local app storage. PuzzleDesk has no account system, cloud sync, or analytics or crash-reporting SDK of its own. On Android and iOS, Google provides ads and ad consent, while Google Play or the Apple App Store handles purchases and optional rating prompts. On iOS, PuzzleDesk does not ask to track you and does not access Apple's advertising identifier (IDFA).</p>
       </aside>
 
       <article class="policy-content">
         <section>
           <h2>1. Scope</h2>
-          <p>This policy explains how PuzzleDesk, developed by Off Hours Studio, handles information in the app. Platform services such as Google Play and Google Mobile Ads also process information under their own policies.</p>
+          <p>This policy explains how PuzzleDesk, developed by Off Hours Studio, handles information in the app on Android (Google Play) and iOS (Apple App Store). Platform services such as Google Play, the Apple App Store, and Google Mobile Ads also process information under their own policies.</p>
         </section>
 
         <section>
@@ -50,72 +50,91 @@
           <ul>
             <li>Current and original puzzle boards, generated puzzle identity and configuration, player entries, elapsed active time, hints, checks, completion state, and undo or redo history.</li>
             <li>Completion records such as puzzle type, difficulty, completion date, active play duration, hint and check counts, and whether developer assistance was used.</li>
+            <li>Statistics, streaks, achievements, and personal bests based on those records.</li>
             <li>Preferences such as appearance, navigation style, last-played puzzle, onboarding state, review-reminder state, and advertising frequency history.</li>
-            <li>On Android, simple cached ownership flags for permanent Remove Ads and Supporter purchases.</li>
+            <li>Your selected age range and related consent status, described in section 4.</li>
+            <li>On Android and iOS, simple cached ownership flags for permanent Remove Ads and Supporter purchases.</li>
           </ul>
-          <p>This information is stored in private app preferences on Android, platform preferences on iOS, or local user preferences on desktop. PuzzleDesk does not upload this gameplay or statistics information to Off Hours Studio.</p>
+          <p>This information is stored in private app storage on Android and iOS, or local user preferences on desktop. PuzzleDesk does not upload this gameplay or statistics information to Off Hours Studio.</p>
           <h3>Backups</h3>
-          <p>Android backup is enabled. Depending on your device and Google backup settings, Android may back up and restore eligible local app data through the operating system. That processing is controlled by Android and your Google account settings, not by an Off Hours Studio server.</p>
+          <p>PuzzleDesk has no cloud sync of its own, but your operating system may back up app data. Depending on your device and backup settings, game saves, statistics, and settings may be included in Android backup, iCloud Backup, or a backup made to a computer, and may be restored from it. Google, Apple, and your device settings control that processing, not an Off Hours Studio server. Restoring is not guaranteed.</p>
+          <p>PuzzleDesk excludes its cached purchase-ownership flags, saved age range, and record of which age range consent was last checked for from these backups. Records kept by Google's SDKs, such as your advertising consent choices, are not excluded by PuzzleDesk.</p>
         </section>
 
         <section>
           <h2>3. Advertising and consent</h2>
-          <p>PuzzleDesk is prepared to use the Google Mobile Ads SDK (AdMob) and Google User Messaging Platform (UMP) in an upcoming Android production release. When advertising is enabled, PuzzleDesk may display banner and interstitial ads. The app requests ads only when UMP reports that ads may be requested, and verified Remove Ads or Supporter ownership suppresses advertising.</p>
+          <p>PuzzleDesk uses the Google Mobile Ads SDK (AdMob) and Google User Messaging Platform (UMP) on Android and iOS to display banner and interstitial ads. The app requests ads only after the age step described below and when UMP reports that ads may be requested. Verified Remove Ads or Supporter ownership suppresses advertising.</p>
           <p>According to Google, the Mobile Ads SDK may automatically collect and share:</p>
           <ul>
             <li>IP address, which may be used to estimate general location.</li>
             <li>App and advertisement interactions, such as app launches, taps, and video views.</li>
-            <li>Diagnostic and performance information, such as launch time, hang rate, and energy usage.</li>
-            <li>Device or account identifiers, including the Android advertising ID, app set ID, and applicable device-related identifiers.</li>
+            <li>Advertising data, such as the ads you have seen.</li>
+            <li>Diagnostic and performance information, such as crash logs, launch time, hang rate, and energy usage.</li>
+            <li>Device or app identifiers. On Android these can include the advertising ID, app set ID, and applicable device-related identifiers. On iOS these can include identifiers limited to the app or developer.</li>
           </ul>
-          <p>Google states that this information may be used for advertising, analytics, and fraud prevention and is encrypted in transit. The exact ads and data uses can depend on your region, consent choices, device settings, and Google account settings.</p>
-          <p>UMP checks consent information when the app starts, presents a consent form when required, and makes a privacy-options entry point available in Settings when Google indicates that one is required.</p>
-          <p>Learn more from <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google's Mobile Ads data disclosure</a>, <a href="https://developers.google.com/admob/android/privacy">Google's UMP documentation</a>, and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
+          <p>Google states that this information may be used for advertising, analytics, and fraud prevention. The exact ads and data uses can depend on your age range, region, consent choices, device settings, and Google account settings. Ads that are not personalized still involve data processing to deliver and measure them and to prevent fraud.</p>
+          <h3>Tracking on iOS</h3>
+          <p>PuzzleDesk does not request App Tracking Transparency permission and does not access Apple's advertising identifier (IDFA) to track you across other companies' apps and websites. Ads are served without it, for example based on context. For players 16 and older, where consent choices allow, Google may also use a publisher first-party ID based on activity in our app to make ads more relevant. Ad networks can measure app installs with Apple's SKAdNetwork, which is designed not to identify you.</p>
+          <h3>Your consent choices</h3>
+          <p>UMP checks consent information and presents a consent form when required, such as for players in the European Economic Area or the United Kingdom under the GDPR. Where Google indicates that privacy options apply, including for certain US state privacy laws, <strong>Manage ad privacy</strong> appears in Settings under Help &amp; Privacy so you can review or change your choices.</p>
+          <p>Learn more from Google's Mobile Ads data disclosures for <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Android</a> and <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">iOS</a>, Google's UMP documentation for <a href="https://developers.google.com/admob/android/privacy">Android</a> and <a href="https://developers.google.com/admob/ios/privacy">iOS</a>, and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
         </section>
 
         <section>
-          <h2>4. Google Play purchases</h2>
-          <p>Android purchases use Google Play Billing. Google Play processes payment details, account information, transaction history, and payment authorization. PuzzleDesk does not receive your full payment-card details.</p>
-          <p>The app receives product information, localized prices, purchase state, product identifiers, and purchase tokens needed to complete, acknowledge, consume, or restore transactions. Purchase tokens are used during billing operations; PuzzleDesk does not intentionally persist purchase tokens, order IDs, or Google account details. It stores only local confirmed-ownership flags for permanent products so an existing entitlement is not lost during a temporary connection failure.</p>
-          <p>Permanent ownership is reconciled with Google Play at startup, when the app returns to the foreground, and when you choose Restore Purchases. Extra Support is a repeatable contribution and is consumed through Google Play; it does not create a permanent entitlement.</p>
-          <p>Google's handling of purchase information is governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and Google Play terms.</p>
-        </section>
-
-        <section>
-          <h2>5. Google Play reviews</h2>
-          <p>PuzzleDesk may ask Google Play to present its standard in-app review interface when that feature is enabled. PuzzleDesk cannot determine whether you submitted a rating and does not receive or store the text of a review. Reviews submitted through Google Play are handled by Google under its policies.</p>
-        </section>
-
-        <section>
-          <h2>6. Analytics, crash reporting, and diagnostics</h2>
-          <p>PuzzleDesk does not currently include a first-party or third-party analytics SDK, and it does not include a third-party crash-reporting SDK such as Firebase Crashlytics or Sentry.</p>
-          <p>PuzzleDesk does not operate a diagnostic collection service or transmit its own diagnostic logs to Off Hours Studio.</p>
-          <p>The Google Mobile Ads SDK may independently collect its own diagnostic and interaction information as described in the advertising section above.</p>
-        </section>
-
-        <section>
-          <h2>7. Accounts, permissions, and sensitive information</h2>
-          <p>PuzzleDesk does not require or provide a PuzzleDesk account. The app does not ask for your name, email address, contacts, photos, microphone, camera, or precise location for gameplay. General location may be inferred by Google from an IP address when Google advertising services operate, as described above.</p>
-        </section>
-
-        <section>
-          <h2>8. Retention and your choices</h2>
+          <h2>4. Age range and younger players</h2>
+          <p>Before any ad consent check or ad request, PuzzleDesk asks for an age range so it can apply advertising protections. You may choose “Prefer not to say,” and you can change your answer in Settings under Help &amp; Privacy. PuzzleDesk does not ask for your exact age or birthday. All puzzles and features remain available whatever you answer.</p>
           <ul>
-            <li>Local gameplay, preferences, and statistics remain until changed, cleared through system app settings, or removed by uninstalling the app, subject to operating-system backup and restore.</li>
-            <li>Where required, you can revisit Google privacy choices through PuzzleDesk Settings. You can also control or reset the Android advertising ID and ad personalization through your device or Google settings.</li>
-            <li>Google Play retains purchase records according to Google's policies. You can manage purchases through Google Play.</li>
+            <li><strong>Under 16, or not disclosed:</strong> PuzzleDesk requests Google's child advertising treatment and G-rated ads, disables the publisher first-party ID, and tells Google's consent platform that the player is under the age of consent.</li>
+            <li><strong>16 to 17:</strong> PuzzleDesk requests teen advertising treatment and ads rated no higher than PG, with Google's normal consent handling.</li>
+            <li><strong>18 or older:</strong> PuzzleDesk requests ads rated no higher than PG, with Google's normal consent handling.</li>
+          </ul>
+          <p>PuzzleDesk stores the age range only on your device and does not send it to Off Hours Studio. The resulting advertising and consent signals are sent to Google. The saved age range and PuzzleDesk's consent status are excluded from Android, iCloud, and computer backups, and uninstalling the app removes them. Google's consent platform keeps its own record of consent choices on the device, which may be included in operating-system backups.</p>
+        </section>
+
+        <section>
+          <h2>5. Purchases and billing</h2>
+          <p>PuzzleDesk offers optional one-time Remove Ads and Supporter purchases and a repeatable Extra Support tip. Android purchases use Google Play Billing, and iOS purchases use Apple's App Store and StoreKit. Google or Apple processes the payment directly, including payment details, account information, transaction history, and payment authorization. PuzzleDesk never receives your payment-card or other payment details.</p>
+          <p>The app receives product information, localized prices, product identifiers, and the purchase or transaction status needed to complete, verify, or restore a purchase. On Android this includes purchase tokens used to acknowledge or consume transactions; PuzzleDesk does not intentionally save purchase tokens, order IDs, or Google account details. On iOS, PuzzleDesk does not save transaction IDs or Apple account details.</p>
+          <p>For permanent purchases, the app stores only a confirmed-ownership flag on your device so an existing entitlement is not lost during a temporary connection failure. That flag is excluded from cloud backup. Ownership is checked with the store again while you use the app, and you can choose Restore Purchases in Settings. Extra Support does not create a permanent entitlement and cannot be restored.</p>
+          <p>Purchase information is handled under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and Google Play terms, or <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a> and App Store terms.</p>
+        </section>
+
+        <section>
+          <h2>6. In-app reviews and updates</h2>
+          <p>PuzzleDesk may occasionally ask Google Play or Apple (through StoreKit) to show its standard in-app rating prompt. The store decides whether it appears, and you can turn these requests off in Settings. Rate PuzzleDesk in Settings opens the store listing. PuzzleDesk cannot determine whether you submitted a rating and does not receive or store your review through the app. Reviews are handled by Google or Apple under their policies.</p>
+          <p>On Android, PuzzleDesk may also offer an optional update through Google Play.</p>
+        </section>
+
+        <section>
+          <h2>7. Analytics, crash reporting, and diagnostics</h2>
+          <p>PuzzleDesk does not include an analytics SDK of its own or from a third party, and it does not include a crash-reporting SDK such as Firebase Crashlytics or Sentry.</p>
+          <p>PuzzleDesk does not operate a diagnostic collection service or transmit its own diagnostic logs to Off Hours Studio.</p>
+          <p>The Google Mobile Ads SDK may collect its own diagnostic and interaction information as described in the advertising section above. Google and Apple may also give developers crash, performance, and store reports according to your device settings.</p>
+        </section>
+
+        <section>
+          <h2>8. Accounts, permissions, and sensitive information</h2>
+          <p>PuzzleDesk does not require or provide a PuzzleDesk account. The app does not ask for your name, email address, contacts, photos, microphone, camera, or precise location. General location may be inferred by Google from an IP address when Google advertising services operate, as described above.</p>
+        </section>
+
+        <section>
+          <h2>9. Retention and your choices</h2>
+          <ul>
+            <li>Local gameplay, preferences, and statistics remain until changed, cleared through Android system settings, or removed by uninstalling or deleting the app. Copies in operating-system backups may remain and be restored.</li>
+            <li>Where available, you can revisit Google privacy choices through Manage ad privacy in Settings. On Android, you can also control or reset the advertising ID and ad personalization through your device or Google settings.</li>
+            <li>Google and Apple retain purchase records according to their policies. You can manage purchases and request refunds through Google Play or your Apple account.</li>
             <li>Because PuzzleDesk has no Off Hours Studio account or gameplay-data server, Off Hours Studio does not hold a server-side gameplay profile to delete.</li>
           </ul>
         </section>
 
         <section>
-          <h2>9. Changes to this policy</h2>
+          <h2>10. Changes to this policy</h2>
           <p>This policy may be updated when PuzzleDesk's features, SDKs, or legal obligations change. The effective date at the top of this page will identify the latest revision.</p>
         </section>
 
         <section>
-          <h2>10. Contact</h2>
-          <p>For privacy questions about PuzzleDesk, contact Off Hours Studio at <a href="mailto:hello.offhoursstudio@gmail.com">hello.offhoursstudio@gmail.com</a>.</p>
+          <h2>11. Contact</h2>
+          <p>For privacy questions about PuzzleDesk, contact Off Hours Studio at <a href="mailto:hello.offhoursstudio@gmail.com">hello.offhoursstudio@gmail.com</a>. If you email us, we receive your email address and anything you include, and use it to respond to you.</p>
         </section>
       </article>
     </div>
